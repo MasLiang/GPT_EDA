@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.gz binary
+*.patch -text -whitespace
+# Preserve upstream technology tables and untouched tool reports byte for byte.
+*.rpt -text -whitespace
+*.rules -text -whitespace

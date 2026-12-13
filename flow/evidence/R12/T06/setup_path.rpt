@@ -1,0 +1,112 @@
+Startpoint: _33287_ (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: _33083_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock core_clock (rise edge)
+   0.00000    0.00000   clock source latency
+   0.00000    0.00000 ^ clk (in)
+   0.08479    0.08479 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.05350    0.13829 ^ clkbuf_4_2_0_clk/Z (CLKBUF_X3)
+   0.05283    0.19112 ^ clkbuf_5_4__f_clk/Z (CLKBUF_X3)
+   0.04183    0.23295 ^ clkbuf_leaf_332_clk/Z (CLKBUF_X3)
+   0.00018    0.23313 ^ _33287_/CK (DFF_X1)
+   0.08221    0.31534 v _33287_/Q (DFF_X1)
+   0.05167    0.36700 v _23776_/ZN (OR2_X1)
+   0.02763    0.39463 v _34798_/CO (HA_X1)
+   0.05167    0.44630 v _21228_/ZN (OR2_X1)
+   0.04939    0.49569 v _34797_/S (HA_X1)
+   0.03810    0.53379 v _20397_/Z (BUF_X1)
+   0.04672    0.58051 ^ _20650_/ZN (AOI21_X1)
+   0.02313    0.60364 v _23049_/ZN (OAI21_X1)
+   0.06649    0.67013 ^ _23050_/ZN (AOI21_X1)
+   0.03606    0.70619 v _23053_/ZN (NAND3_X1)
+   0.05847    0.76466 ^ _23055_/ZN (OAI221_X2)
+   0.02264    0.78730 v _23061_/ZN (NAND2_X4)
+   0.07457    0.86187 ^ _23867_/ZN (AOI221_X2)
+   0.03016    0.89202 ^ rebuffer550/Z (BUF_X4)
+   0.01469    0.90672 v _30718_/ZN (OAI21_X2)
+   0.02506    0.93177 ^ _30720_/ZN (OAI221_X2)
+   0.01884    0.95061 v _30721_/ZN (OAI21_X2)
+   0.07599    1.02660 v _34574_/CO (FA_X1)
+   0.04223    1.06883 v _23155_/ZN (XNOR2_X2)
+   0.04034    1.10917 v _23156_/ZN (XNOR2_X2)
+   0.06581    1.17498 v _23157_/Z (MUX2_X1)
+   0.07143    1.24640 ^ _23158_/ZN (AOI221_X2)
+   0.03139    1.27780 ^ rebuffer187/Z (BUF_X4)
+   0.03113    1.30893 v _23161_/ZN (OAI221_X2)
+   0.07079    1.37972 ^ _23211_/ZN (AOI221_X2)
+   0.01733    1.39705 v _23212_/ZN (AOI21_X1)
+   0.00002    1.39707 v _33083_/D (DFF_X1)
+              1.39707   data arrival time
+
+   0.90000    0.90000   clock core_clock (rise edge)
+   0.00000    0.90000   clock source latency
+   0.00000    0.90000 ^ clk (in)
+   0.08479    0.98479 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.05583    1.04062 ^ clkbuf_4_6_0_clk/Z (CLKBUF_X3)
+   0.05178    1.09240 ^ clkbuf_5_13__f_clk/Z (CLKBUF_X3)
+   0.04242    1.13482 ^ clkbuf_leaf_116_clk/Z (CLKBUF_X3)
+   0.00012    1.13494 ^ _33083_/CK (DFF_X1)
+   0.00000    1.13494   clock reconvergence pessimism
+  -0.03892    1.09602   library setup time
+              1.09602   data required time
+---------------------------------------------------------------
+              1.09602   data required time
+             -1.39707   data arrival time
+---------------------------------------------------------------
+             -0.30105   slack (VIOLATED)
+
+
+Startpoint: _32121_ (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: mem_la_addr[31] (output port clocked by vclk_core)
+Path Group: vclk_core
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock core_clock (rise edge)
+   0.00000    0.00000   clock source latency
+   0.00000    0.00000 ^ clk (in)
+   0.08479    0.08479 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.05583    0.14062 ^ clkbuf_4_6_0_clk/Z (CLKBUF_X3)
+   0.04646    0.18708 ^ clkbuf_5_12__f_clk/Z (CLKBUF_X3)
+   0.04006    0.22714 ^ clkbuf_leaf_42_clk/Z (CLKBUF_X3)
+   0.00014    0.22728 ^ _32121_/CK (DFF_X2)
+   0.12774    0.35502 ^ _32121_/Q (DFF_X2)
+   0.02442    0.37944 v _19803_/ZN (OAI21_X4)
+   0.02734    0.40678 v _19804_/Z (BUF_X16)
+   0.03239    0.43916 v _19819_/Z (BUF_X32)
+   0.02240    0.46156 v _19820_/Z (BUF_X32)
+   0.03941    0.50097 v _19821_/Z (BUF_X32)
+   0.02220    0.52318 v _19822_/Z (BUF_X32)
+   0.02157    0.54475 v _19823_/Z (BUF_X32)
+   0.05609    0.60084 ^ _27169_/Z (MUX2_X1)
+   0.04148    0.64232 ^ _35274_/CO (HA_X1)
+   0.03815    0.68047 ^ _35273_/CO (HA_X1)
+   0.02288    0.70335 ^ _30754_/Z (BUF_X4)
+   0.01188    0.71522 v _30755_/ZN (NAND2_X4)
+   0.03387    0.74909 ^ _30756_/ZN (NOR2_X4)
+   0.05649    0.80558 ^ _30826_/ZN (AND4_X4)
+   0.04225    0.84783 ^ _30827_/ZN (AND3_X4)
+   0.04754    0.89537 ^ _30828_/ZN (AND4_X4)
+   0.03428    0.92965 ^ _35262_/CO (HA_X1)
+   0.04401    0.97366 ^ _27627_/Z (XOR2_X1)
+   0.05287    1.02653 ^ _27628_/Z (MUX2_X1)
+   0.00073    1.02726 ^ mem_la_addr[31] (out)
+              1.02726   data arrival time
+
+   0.90000    0.90000   clock vclk_core (rise edge)
+   0.00000    0.90000   clock network delay (ideal)
+   0.00000    0.90000   clock reconvergence pessimism
+  -0.18000    0.72000   output external delay
+              0.72000   data required time
+---------------------------------------------------------------
+              0.72000   data required time
+             -1.02726   data arrival time
+---------------------------------------------------------------
+             -0.30726   slack (VIOLATED)
+
+

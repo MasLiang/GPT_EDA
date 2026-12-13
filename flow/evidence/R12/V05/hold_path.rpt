@@ -1,0 +1,77 @@
+Startpoint: _84352_ (rising edge-triggered flip-flop clocked by CLK)
+Endpoint: _87701_ (rising edge-triggered flip-flop clocked by CLK)
+Path Group: CLK
+Path Type: min
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock CLK (rise edge)
+   0.00000    0.00000   clock source latency
+   0.00000    0.00000 ^ clk_i (in)
+   0.03156    0.03156 ^ wire1/Z (BUF_X8)
+   0.03646    0.06802 ^ clkbuf_regs_0_CLK/Z (CLKBUF_X3)
+   0.05493    0.12295 ^ clkbuf_0_clk_i_regs/Z (CLKBUF_X3)
+   0.06014    0.18309 ^ clkbuf_2_3_0_clk_i_regs/Z (CLKBUF_X3)
+   0.07185    0.25494 ^ clkbuf_3_6_0_clk_i_regs/Z (CLKBUF_X3)
+   0.07488    0.32981 ^ clkbuf_6_54_0_clk_i_regs/Z (CLKBUF_X3)
+   0.04689    0.37670 ^ clkbuf_leaf_288_clk_i_regs/Z (CLKBUF_X3)
+   0.00020    0.37689 ^ _84352_/CK (DFF_X1)
+   0.09118    0.46807 v _84352_/Q (DFF_X1)
+   0.00062    0.46869 v _87701_/D (DFF_X1)
+              0.46869   data arrival time
+
+   0.00000    0.00000   clock CLK (rise edge)
+   0.00000    0.00000   clock source latency
+   0.00000    0.00000 ^ clk_i (in)
+   0.03156    0.03156 ^ wire1/Z (BUF_X8)
+   0.03646    0.06802 ^ clkbuf_regs_0_CLK/Z (CLKBUF_X3)
+   0.05493    0.12295 ^ clkbuf_0_clk_i_regs/Z (CLKBUF_X3)
+   0.06014    0.18309 ^ clkbuf_2_3_0_clk_i_regs/Z (CLKBUF_X3)
+   0.07849    0.26158 ^ clkbuf_3_7_0_clk_i_regs/Z (CLKBUF_X3)
+   0.09603    0.35761 ^ clkbuf_6_58_0_clk_i_regs/Z (CLKBUF_X3)
+   0.05132    0.40892 ^ clkbuf_leaf_279_clk_i_regs/Z (CLKBUF_X3)
+   0.00010    0.40903 ^ _87701_/CK (DFF_X1)
+   0.00000    0.40903   clock reconvergence pessimism
+   0.00458    0.41361   library hold time
+              0.41361   data required time
+---------------------------------------------------------------
+              0.41361   data required time
+             -0.46869   data arrival time
+---------------------------------------------------------------
+              0.05508   slack (MET)
+
+
+Startpoint: _84960_ (rising edge-triggered flip-flop clocked by CLK)
+Endpoint: lce_cce_req_o[22] (output port clocked by vclk)
+Path Group: vclk
+Path Type: min
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock CLK (rise edge)
+   0.00000    0.00000   clock source latency
+   0.00000    0.00000 ^ clk_i (in)
+   0.03156    0.03156 ^ wire1/Z (BUF_X8)
+   0.03646    0.06802 ^ clkbuf_regs_0_CLK/Z (CLKBUF_X3)
+   0.05493    0.12295 ^ clkbuf_0_clk_i_regs/Z (CLKBUF_X3)
+   0.06014    0.18309 ^ clkbuf_2_3_0_clk_i_regs/Z (CLKBUF_X3)
+   0.07849    0.26158 ^ clkbuf_3_7_0_clk_i_regs/Z (CLKBUF_X3)
+   0.08955    0.35113 ^ clkbuf_6_59_0_clk_i_regs/Z (CLKBUF_X3)
+   0.04972    0.40084 ^ clkbuf_leaf_266_clk_i_regs/Z (CLKBUF_X3)
+   0.00021    0.40105 ^ _84960_/CK (DFF_X1)
+   0.10179    0.50284 v _84960_/Q (DFF_X1)
+   0.00499    0.50783 v lce_cce_req_o[22] (out)
+              0.50783   data arrival time
+
+   0.00000    0.00000   clock vclk (rise edge)
+   0.35500    0.35500   clock network delay (ideal)
+   0.00000    0.35500   clock reconvergence pessimism
+  -0.32400    0.03100   output external delay
+              0.03100   data required time
+---------------------------------------------------------------
+              0.03100   data required time
+             -0.50783   data arrival time
+---------------------------------------------------------------
+              0.47683   slack (MET)
+
+

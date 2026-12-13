@@ -1,0 +1,68 @@
+Startpoint: w_data[28] (input port clocked by vclk_core)
+Endpoint: u_array.g_pe_row[0].g_pe_col[3].u_pe.w_south[4]$_SDFFE_PP0P_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock vclk_core (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.20000    0.20000 ^ input external delay
+   0.00000    0.20000 ^ w_data[28] (in)
+   0.03296    0.23296 ^ hold1593/Z (CLKBUF_X1)
+   0.03249    0.26545 v _71524_/ZN (NAND2_X1)
+   0.03190    0.29735 ^ _71526_/ZN (AOI21_X1)
+   0.00006    0.29740 ^ u_array.g_pe_row[0].g_pe_col[3].u_pe.w_south[4]$_SDFFE_PP0P_/D (DFF_X1)
+              0.29740   data arrival time
+
+   0.00000    0.00000   clock core_clock (rise edge)
+   0.00000    0.00000   clock source latency
+   0.00000    0.00000 ^ clk (in)
+   0.06298    0.06298 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.10786    0.17084 ^ clkbuf_2_2_0_clk/Z (CLKBUF_X3)
+   0.06982    0.24066 ^ clkbuf_6_40_0_clk/Z (CLKBUF_X3)
+   0.04235    0.28300 ^ clkbuf_leaf_118_clk/Z (CLKBUF_X3)
+   0.00063    0.28363 ^ u_array.g_pe_row[0].g_pe_col[3].u_pe.w_south[4]$_SDFFE_PP0P_/CK (DFF_X1)
+   0.00000    0.28363   clock reconvergence pessimism
+   0.01226    0.29589   library hold time
+              0.29589   data required time
+---------------------------------------------------------------
+              0.29589   data required time
+             -0.29740   data arrival time
+---------------------------------------------------------------
+              0.00151   slack (MET)
+
+
+Startpoint: g_deskew[1].g_deskewn.dr[5][15]$_SDFFCE_PN0P_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: c_data[47] (output port clocked by vclk_core)
+Path Group: vclk_core
+Path Type: min
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock core_clock (rise edge)
+   0.00000    0.00000   clock source latency
+   0.00000    0.00000 ^ clk (in)
+   0.06298    0.06298 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.10366    0.16665 ^ clkbuf_2_3_0_clk/Z (CLKBUF_X3)
+   0.07449    0.24113 ^ clkbuf_6_58_0_clk/Z (CLKBUF_X3)
+   0.04365    0.28479 ^ clkbuf_leaf_224_clk/Z (CLKBUF_X3)
+   0.00016    0.28495 ^ g_deskew[1].g_deskewn.dr[5][15]$_SDFFCE_PN0P_/CK (DFF_X1)
+   0.08543    0.37038 v g_deskew[1].g_deskewn.dr[5][15]$_SDFFCE_PN0P_/Q (DFF_X1)
+   0.00003    0.37041 v c_data[47] (out)
+              0.37041   data arrival time
+
+   0.00000    0.00000   clock vclk_core (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.00000    0.00000   clock reconvergence pessimism
+  -0.20000   -0.20000   output external delay
+             -0.20000   data required time
+---------------------------------------------------------------
+             -0.20000   data required time
+             -0.37041   data arrival time
+---------------------------------------------------------------
+              0.57041   slack (MET)
+
+

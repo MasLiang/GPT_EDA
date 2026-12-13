@@ -1,0 +1,167 @@
+Startpoint: rst_ni (input port clocked by paired_virtual)
+Endpoint: icache/i_spill_register_req/spill_register_flushable_i/gen_spill_reg_b_data_q_reg_addr__14_
+          (removal check against rising-edge clock clk_i)
+Path Group: asynchronous
+Path Type: min
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock paired_virtual (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.60000    0.60000 ^ input external delay
+   0.00000    0.60000 ^ rst_ni (in)
+   0.12785    0.72785 ^ icache/U2/Z (BUF_X2)
+   0.01306    0.74091 ^ icache/i_spill_register_req/spill_register_flushable_i/gen_spill_reg_b_data_q_reg_addr__14_/RN (DFFR_X1)
+              0.74091   data arrival time
+
+   0.00000    0.00000   clock clk_i (rise edge)
+   0.00000    0.00000   clock source latency
+   0.00000    0.00000 ^ clk_i (in)
+   0.03149    0.03149 ^ clkbuf_regs_0_clk_i/Z (CLKBUF_X3)
+   0.05802    0.08950 ^ clkbuf_0_clk_i_regs/Z (CLKBUF_X3)
+   0.06835    0.15786 ^ clkbuf_2_3_0_clk_i_regs/Z (CLKBUF_X3)
+   0.06320    0.22106 ^ clkbuf_5_28__f_clk_i_regs/Z (CLKBUF_X3)
+   0.04677    0.26783 ^ clkbuf_leaf_165_clk_i_regs/Z (CLKBUF_X3)
+   0.00023    0.26806 ^ icache/i_spill_register_req/spill_register_flushable_i/gen_spill_reg_b_data_q_reg_addr__14_/CK (DFFR_X1)
+   0.00000    0.26806   clock reconvergence pessimism
+   0.32849    0.59655   library removal time
+              0.59655   data required time
+---------------------------------------------------------------
+              0.59655   data required time
+             -0.74091   data arrival time
+---------------------------------------------------------------
+              0.14436   slack (MET)
+
+
+Startpoint: icache/i_lookup/g_sets_0__gen_scm_i_tag/CG_WE_GLOBAL/clk_en_reg
+            (negative level-sensitive latch clocked by clk_i)
+Endpoint: icache/i_lookup/g_sets_0__gen_scm_i_tag/CG_WE_GLOBAL/U2
+          (rising clock gating-check end-point clocked by clk_i)
+Path Group: gated clock
+Path Type: min
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   1.50000    1.50000   clock clk_i (fall edge)
+   0.00000    1.50000   clock source latency
+   0.00000    1.50000 v clk_i (in)
+   0.03241    1.53241 v clkbuf_regs_0_clk_i/Z (CLKBUF_X3)
+   0.06111    1.59352 v clkbuf_0_clk_i_regs/Z (CLKBUF_X3)
+   0.07259    1.66611 v clkbuf_2_3_0_clk_i_regs/Z (CLKBUF_X3)
+   0.06867    1.73478 v clkbuf_5_24__f_clk_i_regs/Z (CLKBUF_X3)
+   0.04657    1.78135 v clkbuf_leaf_133_clk_i_regs/Z (CLKBUF_X3)
+   0.00020    1.78156 v icache/i_lookup/g_sets_0__gen_scm_i_tag/CG_WE_GLOBAL/clk_en_reg/GN (DLL_X1)
+   0.06187    1.84343 ^ icache/i_lookup/g_sets_0__gen_scm_i_tag/CG_WE_GLOBAL/clk_en_reg/Q (DLL_X1)
+   0.00050    1.84393 ^ icache/i_lookup/g_sets_0__gen_scm_i_tag/CG_WE_GLOBAL/U2/A1 (AND2_X1)
+              1.84393   data arrival time
+
+   1.50000    1.50000   clock clk_i (fall edge)
+   0.00000    1.50000   clock source latency
+   0.00000    1.50000 v clk_i (in)
+   0.02618    1.52618 v delaybuf_22_clk_i/Z (CLKBUF_X3)
+   0.03333    1.55951 v delaybuf_23_clk_i/Z (CLKBUF_X3)
+   0.03032    1.58983 v delaybuf_24_clk_i/Z (CLKBUF_X3)
+   0.02927    1.61910 v delaybuf_25_clk_i/Z (CLKBUF_X3)
+   0.03016    1.64926 v delaybuf_26_clk_i/Z (CLKBUF_X3)
+   0.03080    1.68006 v delaybuf_27_clk_i/Z (CLKBUF_X3)
+   0.03065    1.71071 v delaybuf_28_clk_i/Z (CLKBUF_X3)
+   0.04142    1.75213 v clkbuf_0_clk_i/Z (CLKBUF_X3)
+   0.04583    1.79796 v clkbuf_1_0__f_clk_i/Z (CLKBUF_X3)
+   0.00216    1.80011 v icache/i_lookup/g_sets_0__gen_scm_i_tag/CG_WE_GLOBAL/U2/A2 (AND2_X1)
+   0.00000    1.80011   clock reconvergence pessimism
+   0.00000    1.80011   clock gating hold time
+              1.80011   data required time
+---------------------------------------------------------------
+              1.80011   data required time
+             -1.84393   data arrival time
+---------------------------------------------------------------
+              0.04381   slack (MET)
+
+
+Startpoint: icache/i_spill_register_resp/spill_register_flushable_i/gen_spill_reg_b_data_q_reg_data__31_
+            (rising edge-triggered flip-flop clocked by clk_i)
+Endpoint: icache/gen_prefetcher_3__i_snitch_icache_l0/data_reg_1__159_
+          (positive level-sensitive latch clocked by clk_i')
+Path Group: clk_i
+Path Type: min
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock clk_i (rise edge)
+   0.00000    0.00000   clock source latency
+   0.00000    0.00000 ^ clk_i (in)
+   0.03149    0.03149 ^ clkbuf_regs_0_clk_i/Z (CLKBUF_X3)
+   0.05802    0.08950 ^ clkbuf_0_clk_i_regs/Z (CLKBUF_X3)
+   0.06835    0.15786 ^ clkbuf_2_3_0_clk_i_regs/Z (CLKBUF_X3)
+   0.06320    0.22106 ^ clkbuf_5_28__f_clk_i_regs/Z (CLKBUF_X3)
+   0.04707    0.26814 ^ clkbuf_leaf_169_clk_i_regs/Z (CLKBUF_X3)
+   0.00029    0.26843 ^ icache/i_spill_register_resp/spill_register_flushable_i/gen_spill_reg_b_data_q_reg_data__31_/CK (DFFR_X1)
+   0.09067    0.35910 v icache/i_spill_register_resp/spill_register_flushable_i/gen_spill_reg_b_data_q_reg_data__31_/Q (DFFR_X1)
+   0.09416    0.45326 v icache/i_spill_register_resp/spill_register_flushable_i/U144/Z (MUX2_X1)
+   0.06742    0.52068 ^ icache/i_refill/U200/ZN (INV_X1)
+   0.01381    0.53449 v icache/i_refill/U199/ZN (INV_X1)
+   0.07436    0.60885 v icache/i_handler/U2018/Z (MUX2_X1)
+   0.05574    0.66458 v icache/hold4018/Z (CLKBUF_X1)
+   0.09270    0.75728 v icache/hold3866/Z (CLKBUF_X1)
+   0.04736    0.80464 v icache/gen_prefetcher_3__i_spill_register_prefetch_resp/U16/Z (CLKBUF_X1)
+   0.02608    0.83072 v icache/gen_prefetcher_3__i_snitch_icache_l0/hold4020/Z (CLKBUF_X1)
+   0.02505    0.85578 v icache/gen_prefetcher_3__i_snitch_icache_l0/hold3867/Z (CLKBUF_X1)
+   0.03656    0.89233 v icache/gen_prefetcher_3__i_snitch_icache_l0/hold4021/Z (CLKBUF_X1)
+   0.00005    0.89238 v icache/gen_prefetcher_3__i_snitch_icache_l0/data_reg_1__159_/D (DLH_X1)
+              0.89238   data arrival time
+
+   0.00000    0.00000   clock clk_i' (fall edge)
+   0.00000    0.00000   clock source latency
+   0.00000    0.00000 ^ clk_i (in)
+   0.03149    0.03149 ^ clkbuf_regs_0_clk_i/Z (CLKBUF_X3)
+   0.05802    0.08950 ^ clkbuf_0_clk_i_regs/Z (CLKBUF_X3)
+   0.06606    0.15556 ^ clkbuf_2_2_0_clk_i_regs/Z (CLKBUF_X3)
+   0.06182    0.21738 ^ clkbuf_5_16__f_clk_i_regs/Z (CLKBUF_X3)
+   0.04654    0.26392 ^ clkbuf_leaf_254_clk_i_regs/Z (CLKBUF_X3)
+   0.00705    0.27097 v icache/gen_prefetcher_3__i_snitch_icache_l0/i_clk_inv/U1_6/ZN (INV_X1)
+   0.28316    0.55414 v icache/gen_prefetcher_3__i_snitch_icache_l0/gen_array_1__gen_latch_i_clk_gate/U2/ZN (AND2_X1)
+   0.29341    0.84755 v icache/gen_prefetcher_3__i_snitch_icache_l0/data_reg_1__159_/G (DLH_X1)
+   0.00000    0.84755   clock reconvergence pessimism
+   0.13371    0.98126   library hold time
+              0.98126   data required time
+---------------------------------------------------------------
+              0.98126   data required time
+             -0.89238   data arrival time
+---------------------------------------------------------------
+             -0.08888   slack (VIOLATED)
+
+
+Startpoint: icache/i_spill_register_req/spill_register_flushable_i/gen_spill_reg_b_full_q_reg
+            (rising edge-triggered flip-flop clocked by clk_i)
+Endpoint: refill_qvalid_o (output port clocked by paired_virtual)
+Path Group: paired_virtual
+Path Type: min
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock clk_i (rise edge)
+   0.00000    0.00000   clock source latency
+   0.00000    0.00000 ^ clk_i (in)
+   0.03149    0.03149 ^ clkbuf_regs_0_clk_i/Z (CLKBUF_X3)
+   0.05802    0.08950 ^ clkbuf_0_clk_i_regs/Z (CLKBUF_X3)
+   0.06606    0.15556 ^ clkbuf_2_2_0_clk_i_regs/Z (CLKBUF_X3)
+   0.06077    0.21633 ^ clkbuf_5_17__f_clk_i_regs/Z (CLKBUF_X3)
+   0.04260    0.25893 ^ clkbuf_leaf_230_clk_i_regs/Z (CLKBUF_X3)
+   0.00008    0.25901 ^ icache/i_spill_register_req/spill_register_flushable_i/gen_spill_reg_b_full_q_reg/CK (DFFR_X1)
+   0.06963    0.32864 ^ icache/i_spill_register_req/spill_register_flushable_i/gen_spill_reg_b_full_q_reg/QN (DFFR_X1)
+   0.02905    0.35769 v icache/i_spill_register_req/spill_register_flushable_i/U14/ZN (NAND2_X1)
+   0.00208    0.35976 v refill_qvalid_o (out)
+              0.35976   data arrival time
+
+   0.00000    0.00000   clock paired_virtual (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.00000    0.00000   clock reconvergence pessimism
+  -0.60000   -0.60000   output external delay
+             -0.60000   data required time
+---------------------------------------------------------------
+             -0.60000   data required time
+             -0.35976   data arrival time
+---------------------------------------------------------------
+              0.95976   slack (MET)
+
+

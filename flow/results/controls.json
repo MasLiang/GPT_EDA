@@ -1,0 +1,50 @@
+{
+  "V05": {
+    "Config3-TD": {
+      "setup_wns_ps": -5913.936895751704,
+      "setup_ws_ns": -5.913936895751704,
+      "setup_tns_ns": -748.9434210583568,
+      "hold_wns_ps": -328.94875712230487,
+      "hold_tns_ns": -15.053274182719178
+    },
+    "PureSTA-2.5": {
+      "setup_wns_ps": -5874.958297624744,
+      "setup_ws_ns": -5.874958297624744,
+      "setup_tns_ns": -88.33319498080527,
+      "hold_wns_ps": 0.0,
+      "hold_tns_ns": 0.0
+    }
+  },
+  "V06": {
+    "Config3-TD": {
+      "setup_wns_ps": -1151.2581998829319,
+      "setup_ws_ns": -1.1512581998829319,
+      "setup_tns_ns": -1171.2951391018578,
+      "hold_wns_ps": 0.0,
+      "hold_tns_ns": 0.0
+    },
+    "PureSTA-2.5": {
+      "setup_wns_ps": -1155.2243606161028,
+      "setup_ws_ns": -1.1552243606161028,
+      "setup_tns_ns": -1140.1764368201839,
+      "hold_wns_ps": 0.0,
+      "hold_tns_ns": 0.0
+    }
+  },
+  "V07": {
+    "Config3-TD": {
+      "setup_wns_ps": -459.8764702379299,
+      "setup_ws_ns": -0.4598764702379299,
+      "setup_tns_ns": -395.90199207850674,
+      "hold_wns_ps": 0.0,
+      "hold_tns_ns": 0.0
+    },
+    "PureSTA-2.5": {
+      "setup_wns_ps": -451.46586469257954,
+      "setup_ws_ns": -0.45146586469257954,
+      "setup_tns_ns": -394.54786815440457,
+      "hold_wns_ps": 0.0,
+      "hold_tns_ns": 0.0
+    }
+  }
+}

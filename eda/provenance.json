@@ -1,0 +1,19 @@
+{
+  "openroad": "f131605002c80444f79b18e95e0c7cb657ec024d",
+  "build_tools": {
+    "bazel": "bazel 9.2.0",
+    "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "g++": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "cmake": "cmake version 3.31.9",
+    "ninja": null,
+    "ccache": null,
+    "mold": null,
+    "clang++": "clang version 23.1.2",
+    "ld.lld": "LLD 23.1.2 (compatible with GNU linkers)"
+  },
+  "patch_sha256": "2b6f9cc9abee53d0d9666839935750acc1ed6319df1296df94e8d0e9bbce6c37",
+  "binary_sha256": {
+    "Config3": "b88d8f5867d0d79aaddf13223fa59bff612fd56b27318c883f9368beebd90d55",
+    "R12": "876f9e1393f589bd6ddccde293b3534c73eb0581e970e4b5aa3fe6ae3d423c78"
+  }
+}

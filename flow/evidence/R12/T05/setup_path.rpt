@@ -1,0 +1,90 @@
+Startpoint: dpath.a_reg.out[2]$_DFFE_PP_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: dpath.b_reg.out[14]$_DFFE_PP_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock core_clock (rise edge)
+   0.00000    0.00000   clock source latency
+   0.00000    0.00000 ^ clk (in)
+   0.03102    0.03102 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.03991    0.07094 ^ clkbuf_2_0__f_clk/Z (CLKBUF_X3)
+   0.00036    0.07129 ^ dpath.a_reg.out[2]$_DFFE_PP_/CK (DFF_X1)
+   0.10755    0.17884 ^ dpath.a_reg.out[2]$_DFFE_PP_/Q (DFF_X1)
+   0.03195    0.21079 v _507_/ZN (NAND2_X2)
+   0.02647    0.23727 ^ _520_/ZN (NAND2_X4)
+   0.01031    0.24758 v _536_/ZN (NOR2_X4)
+   0.01655    0.26413 ^ _539_/ZN (NAND2_X2)
+   0.01595    0.28008 v _543_/ZN (NAND2_X4)
+   0.01424    0.29432 ^ _736_/ZN (NAND2_X4)
+   0.01241    0.30673 v _738_/ZN (NAND2_X4)
+   0.02183    0.32856 ^ _745_/ZN (NAND2_X4)
+   0.02580    0.35436 v _753_/ZN (NAND3_X4)
+   0.02470    0.37906 ^ _756_/ZN (NAND2_X4)
+   0.01385    0.39291 v _757_/ZN (INV_X8)
+   0.02402    0.41693 v _758_/Z (BUF_X32)
+   0.01641    0.43334 ^ _759_/ZN (NAND2_X1)
+   0.01632    0.44966 v _767_/ZN (NAND3_X1)
+   0.00003    0.44969 v dpath.b_reg.out[14]$_DFFE_PP_/D (DFF_X1)
+              0.44969   data arrival time
+
+   0.25000    0.25000   clock core_clock (rise edge)
+   0.00000    0.25000   clock source latency
+   0.00000    0.25000 ^ clk (in)
+   0.03102    0.28102 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04064    0.32166 ^ clkbuf_2_3__f_clk/Z (CLKBUF_X3)
+   0.00034    0.32201 ^ dpath.b_reg.out[14]$_DFFE_PP_/CK (DFF_X1)
+   0.00000    0.32201   clock reconvergence pessimism
+  -0.03571    0.28630   library setup time
+              0.28630   data required time
+---------------------------------------------------------------
+              0.28630   data required time
+             -0.44969   data arrival time
+---------------------------------------------------------------
+             -0.16339   slack (VIOLATED)
+
+
+Startpoint: dpath.a_reg.out[5]$_DFFE_PP_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: resp_msg[15] (output port clocked by vclk_core_clock)
+Path Group: vclk_core_clock
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock core_clock (rise edge)
+   0.00000    0.00000   clock source latency
+   0.00000    0.00000 ^ clk (in)
+   0.03102    0.03102 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.03991    0.07094 ^ clkbuf_2_0__f_clk/Z (CLKBUF_X3)
+   0.00028    0.07121 ^ dpath.a_reg.out[5]$_DFFE_PP_/CK (DFF_X1)
+   0.09564    0.16686 v dpath.a_reg.out[5]$_DFFE_PP_/Q (DFF_X1)
+   0.02918    0.19603 ^ _533_/ZN (NAND2_X2)
+   0.00883    0.20486 v _556_/ZN (INV_X1)
+   0.03272    0.23758 ^ _558_/ZN (NOR2_X1)
+   0.02396    0.26154 v _564_/ZN (NAND2_X2)
+   0.03237    0.29390 ^ _565_/ZN (NOR2_X2)
+   0.01544    0.30935 v _566_/ZN (NAND2_X1)
+   0.02624    0.33559 ^ _573_/ZN (NAND2_X1)
+   0.02181    0.35740 v _615_/ZN (NAND2_X1)
+   0.01613    0.37353 ^ _633_/ZN (NAND2_X1)
+   0.01240    0.38593 v _639_/ZN (NAND2_X1)
+   0.01958    0.40550 ^ _641_/ZN (NAND2_X1)
+   0.00018    0.40568 ^ resp_msg[15] (out)
+              0.40568   data arrival time
+
+   0.25000    0.25000   clock vclk_core_clock (rise edge)
+   0.07000    0.32000   clock network delay (ideal)
+   0.00000    0.32000   clock reconvergence pessimism
+  -0.05000    0.27000   output external delay
+              0.27000   data required time
+---------------------------------------------------------------
+              0.27000   data required time
+             -0.40568   data arrival time
+---------------------------------------------------------------
+             -0.13568   slack (VIOLATED)
+
+

@@ -1,0 +1,22 @@
+{
+  "schema": "observable_evolution_r1_r3_v1",
+  "weight": 2.5,
+  "keep_resize_below_overflow": 0,
+  "timing_tolerance_ns": 0.000001,
+  "formal_gp_time_multiple": 2.5,
+  "minimum_frozen_gp_cap_s": 1.0,
+  "gp_cap_rule": "max(1.0 second, 2.5 * measured same-case 8-P-core Config3 GP seconds). Only GCD has the 1.0 s floor. Actual wall and cap are reported independently.",
+  "setup_wns_regression_fraction_of_period": 0.01,
+  "setup_tns_regression_fraction_of_primary_denominator": 0.02,
+  "hold": "strict_no_regression_at_numeric_tolerance; preserve closed 0/0",
+  "worst_allowed_via_growth_fraction": 0.10,
+  "worst_allowed_new_buffer_area_growth_fraction": 0.20,
+  "zero_primary_buffer_area_rule": "limit additional buffer area to 1.0 square micron",
+  "primary": "Config3",
+  "seed": "PureSTA-2.5",
+  "same_observation_control": "Config3-TD",
+  "tns_denominator": "period_ns + abs(Config3[case][side]_tns_ns)",
+  "panel": "all seven physical and per-case guards; validation timing rank strictly better than each of the three anchors; four aggregate setup/hold no-harm metrics relative to Config3; no physical-cost-only wins",
+  "validation_timing_rank_descending": ["both_closed_count","worst_wns_cycles","mean_worst_wns_cycles","mean_scaled_tns","worst_setup_margin_cycles","mean_setup_margin_cycles"],
+  "early_stop": "each light design's signoff or substantial setup/hold regression; GP enforcement formally on 8P; 2P GP times are observational only"
+}

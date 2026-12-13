@@ -1,0 +1,95 @@
+{
+  "status": "NOT_PROMOTED",
+  "issues": [
+    "validation.regressed.mean_scaled_tns.setup"
+  ],
+  "grade": {
+    "Config3": {
+      "rank": [
+        0,
+        -3.635834843,
+        -1.554321038,
+        -0.494816593,
+        -3.635834843,
+        -1.554321038
+      ],
+      "worst_wns_cycles": {
+        "setup": -3.635834843073048,
+        "hold": 0.0
+      },
+      "mean_scaled_tns": {
+        "setup": -0.9896331860268268,
+        "hold": 0.0
+      }
+    },
+    "PureSTA-2.5": {
+      "rank": [
+        0,
+        -3.626517468,
+        -1.551865171,
+        -0.574724205,
+        -3.626517468,
+        -1.551865171
+      ],
+      "worst_wns_cycles": {
+        "setup": -3.626517467669595,
+        "hold": 0.0
+      },
+      "mean_scaled_tns": {
+        "setup": -1.14944841096137,
+        "hold": 0.0
+      }
+    },
+    "Config3-TD": {
+      "rank": [
+        0,
+        -3.650578331,
+        -1.562027967,
+        -3.952083834,
+        -3.650578331,
+        -1.562027967
+      ],
+      "worst_wns_cycles": {
+        "setup": -3.650578330710928,
+        "hold": -0.20305478834710175
+      },
+      "mean_scaled_tns": {
+        "setup": -4.806786148863486,
+        "hold": -3.09738151907802
+      }
+    },
+    "candidate": {
+      "rank": [
+        0,
+        -3.611377315,
+        -1.544584296,
+        -0.495204985,
+        -3.611377315,
+        -1.544584296
+      ],
+      "worst_wns_cycles": {
+        "setup": -3.61137731516341,
+        "hold": 0.0
+      },
+      "mean_scaled_tns": {
+        "setup": -0.9904099707887059,
+        "hold": 0.0
+      }
+    }
+  },
+  "writer": {
+    "model": "gpt-6.3-astra",
+    "effort": "ultra",
+    "wall_s": 5046.868166508968,
+    "usage": {
+      "input_tokens": 5153675,
+      "cached_input_tokens": 5088384,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 26821,
+      "reasoning_output_tokens": 12037,
+      "uncached_input_tokens": 65291,
+      "total_tokens": 5180496
+    },
+    "training_probes": 14
+  }
+}

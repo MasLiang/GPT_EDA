@@ -1,0 +1,65 @@
+Startpoint: irq[5] (input port clocked by vclk_core)
+Endpoint: irq_pending[5]$_DFF_P_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock vclk_core (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.18000    0.18000 ^ input external delay
+   0.00000    0.18000 ^ irq[5] (in)
+   0.02558    0.20558 ^ hold608/Z (CLKBUF_X1)
+   0.00666    0.21224 v _28273_/ZN (INV_X1)
+   0.02936    0.24160 v hold609/Z (CLKBUF_X1)
+   0.01800    0.25960 ^ _28276_/ZN (OAI21_X1)
+   0.00002    0.25961 ^ irq_pending[5]$_DFF_P_/D (DFF_X1)
+              0.25961   data arrival time
+
+   0.00000    0.00000   clock core_clock (rise edge)
+   0.00000    0.00000   clock source latency
+   0.00000    0.00000 ^ clk (in)
+   0.08479    0.08479 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.05343    0.13822 ^ clkbuf_4_13_0_clk/Z (CLKBUF_X3)
+   0.05818    0.19641 ^ clkbuf_5_26__f_clk/Z (CLKBUF_X3)
+   0.04593    0.24233 ^ clkbuf_leaf_150_clk/Z (CLKBUF_X3)
+   0.00007    0.24240 ^ irq_pending[5]$_DFF_P_/CK (DFF_X1)
+   0.00000    0.24240   clock reconvergence pessimism
+   0.00954    0.25194   library hold time
+              0.25194   data required time
+---------------------------------------------------------------
+              0.25194   data required time
+             -0.25961   data arrival time
+---------------------------------------------------------------
+              0.00768   slack (MET)
+
+
+Startpoint: resetn (input port clocked by vclk_core)
+Endpoint: mem_la_read (output port clocked by vclk_core)
+Path Group: vclk_core
+Path Type: min
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock vclk_core (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.18000    0.18000 v input external delay
+   0.00000    0.18000 v resetn (in)
+   0.07057    0.25057 v _19967_/Z (BUF_X1)
+   0.04981    0.30038 v _25459_/ZN (AND2_X4)
+   0.00154    0.30192 v mem_la_read (out)
+              0.30192   data arrival time
+
+   0.00000    0.00000   clock vclk_core (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.00000    0.00000   clock reconvergence pessimism
+  -0.18000   -0.18000   output external delay
+             -0.18000   data required time
+---------------------------------------------------------------
+             -0.18000   data required time
+             -0.30192   data arrival time
+---------------------------------------------------------------
+              0.48192   slack (MET)
+
+

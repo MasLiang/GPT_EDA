@@ -1,0 +1,63 @@
+Startpoint: req_msg[13] (input port clocked by vclk_core_clock)
+Endpoint: dpath.b_reg.out[13]$_DFFE_PP_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock vclk_core_clock (rise edge)
+   0.07000    0.07000   clock network delay (ideal)
+   0.05000    0.12000 ^ input external delay
+   0.00000    0.12000 ^ req_msg[13] (in)
+   0.01338    0.13338 v _769_/ZN (AOI22_X2)
+   0.01209    0.14548 ^ _771_/ZN (NAND2_X1)
+   0.00002    0.14550 ^ dpath.b_reg.out[13]$_DFFE_PP_/D (DFF_X1)
+              0.14550   data arrival time
+
+   0.00000    0.00000   clock core_clock (rise edge)
+   0.00000    0.00000   clock source latency
+   0.00000    0.00000 ^ clk (in)
+   0.03112    0.03112 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04002    0.07114 ^ clkbuf_2_3__f_clk/Z (CLKBUF_X3)
+   0.00026    0.07139 ^ dpath.b_reg.out[13]$_DFFE_PP_/CK (DFF_X1)
+   0.00000    0.07139   clock reconvergence pessimism
+   0.00925    0.08064   library hold time
+              0.08064   data required time
+---------------------------------------------------------------
+              0.08064   data required time
+             -0.14550   data arrival time
+---------------------------------------------------------------
+              0.06486   slack (MET)
+
+
+Startpoint: ctrl.state.out[0]$_DFF_P_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: req_rdy (output port clocked by vclk_core_clock)
+Path Group: vclk_core_clock
+Path Type: min
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock core_clock (rise edge)
+   0.00000    0.00000   clock source latency
+   0.00000    0.00000 ^ clk (in)
+   0.03112    0.03112 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04002    0.07114 ^ clkbuf_2_3__f_clk/Z (CLKBUF_X3)
+   0.00031    0.07144 ^ ctrl.state.out[0]$_DFF_P_/CK (DFF_X1)
+   0.08849    0.15993 v ctrl.state.out[0]$_DFF_P_/Q (DFF_X1)
+   0.00002    0.15996 v req_rdy (out)
+              0.15996   data arrival time
+
+   0.00000    0.00000   clock vclk_core_clock (rise edge)
+   0.07000    0.07000   clock network delay (ideal)
+   0.00000    0.07000   clock reconvergence pessimism
+  -0.05000    0.02000   output external delay
+              0.02000   data required time
+---------------------------------------------------------------
+              0.02000   data required time
+             -0.15996   data arrival time
+---------------------------------------------------------------
+              0.13996   slack (MET)
+
+

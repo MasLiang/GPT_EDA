@@ -1,0 +1,207 @@
+Startpoint: rst_ni (input port clocked by paired_virtual)
+Endpoint: icache/i_lookup/data_rsp_q_reg_240_
+          (recovery check against rising-edge clock clk_i)
+Path Group: asynchronous
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock paired_virtual (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.60000    0.60000 ^ input external delay
+   0.00000    0.60000 ^ rst_ni (in)
+   0.11449    0.71449 ^ icache/U2/Z (BUF_X2)
+   0.22117    0.93566 ^ icache/i_lookup/U96/Z (CLKBUF_X1)
+   0.09799    1.03365 ^ icache/i_lookup/U85/Z (CLKBUF_X1)
+   0.05256    1.08620 ^ icache/i_lookup/wire66/Z (BUF_X4)
+   0.08822    1.17442 ^ icache/i_lookup/U105/Z (CLKBUF_X1)
+   0.04564    1.22006 ^ icache/i_lookup/max_cap62/Z (BUF_X4)
+   0.17951    1.39957 ^ icache/i_lookup/U106/Z (CLKBUF_X1)
+   0.00441    1.40398 ^ icache/i_lookup/data_rsp_q_reg_240_/RN (DFFR_X1)
+              1.40398   data arrival time
+
+   3.00000    3.00000   clock clk_i (rise edge)
+   0.00000    3.00000   clock source latency
+   0.00000    3.00000 ^ clk_i (in)
+   0.03089    3.03089 ^ clkbuf_regs_0_clk_i/Z (CLKBUF_X3)
+   0.06134    3.09223 ^ clkbuf_0_clk_i_regs/Z (CLKBUF_X3)
+   0.06978    3.16200 ^ clkbuf_2_3_0_clk_i_regs/Z (CLKBUF_X3)
+   0.05241    3.21441 ^ clkbuf_5_27__f_clk_i_regs/Z (CLKBUF_X3)
+   0.04041    3.25482 ^ clkbuf_leaf_106_clk_i_regs/Z (CLKBUF_X3)
+   0.00024    3.25507 ^ icache/i_lookup/data_rsp_q_reg_240_/CK (DFFR_X1)
+   0.00000    3.25507   clock reconvergence pessimism
+   0.03495    3.29002   library recovery time
+              3.29002   data required time
+---------------------------------------------------------------
+              3.29002   data required time
+             -1.40398   data arrival time
+---------------------------------------------------------------
+              1.88604   slack (MET)
+
+
+Startpoint: icache/gen_prefetcher_0__i_snitch_icache_l0/gen_array_1__gen_latch_i_clk_gate/clk_en_reg
+            (negative level-sensitive latch clocked by clk_i')
+Endpoint: icache/gen_prefetcher_0__i_snitch_icache_l0/gen_array_1__gen_latch_i_clk_gate/U2
+          (rising clock gating-check end-point clocked by clk_i')
+Path Group: gated clock
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock clk_i' (fall edge)
+   0.00000    0.00000   clock source latency
+   0.00000    0.00000 ^ clk_i (in)
+   0.03089    0.03089 ^ clkbuf_regs_0_clk_i/Z (CLKBUF_X3)
+   0.06134    0.09223 ^ clkbuf_0_clk_i_regs/Z (CLKBUF_X3)
+   0.06978    0.16200 ^ clkbuf_2_3_0_clk_i_regs/Z (CLKBUF_X3)
+   0.05440    0.21640 ^ clkbuf_5_30__f_clk_i_regs/Z (CLKBUF_X3)
+   0.04116    0.25756 ^ clkbuf_leaf_91_clk_i_regs/Z (CLKBUF_X3)
+   0.00685    0.26441 v icache/gen_prefetcher_0__i_snitch_icache_l0/i_clk_inv/U1_29/ZN (INV_X1)
+   0.00001    0.26442 v icache/gen_prefetcher_0__i_snitch_icache_l0/gen_array_1__gen_latch_i_clk_gate/clk_en_reg/GN (DLL_X1)
+   1.38374    1.64816   time given to startpoint
+   0.00000    1.64816 ^ icache/gen_prefetcher_0__i_snitch_icache_l0/gen_array_1__gen_latch_i_clk_gate/clk_en_reg/D (DLL_X1)
+   0.03485    1.68302 ^ icache/gen_prefetcher_0__i_snitch_icache_l0/gen_array_1__gen_latch_i_clk_gate/clk_en_reg/Q (DLL_X1)
+   0.00003    1.68305 ^ icache/gen_prefetcher_0__i_snitch_icache_l0/gen_array_1__gen_latch_i_clk_gate/U2/A1 (AND2_X1)
+              1.68305   data arrival time
+
+   1.50000    1.50000   clock clk_i' (rise edge)
+   0.00000    1.50000   clock source latency
+   0.00000    1.50000 v clk_i (in)
+   0.03178    1.53178 v clkbuf_regs_0_clk_i/Z (CLKBUF_X3)
+   0.06469    1.59646 v clkbuf_0_clk_i_regs/Z (CLKBUF_X3)
+   0.07425    1.67071 v clkbuf_2_3_0_clk_i_regs/Z (CLKBUF_X3)
+   0.05674    1.72746 v clkbuf_5_30__f_clk_i_regs/Z (CLKBUF_X3)
+   0.04232    1.76977 v clkbuf_leaf_91_clk_i_regs/Z (CLKBUF_X3)
+   0.01214    1.78192 ^ icache/gen_prefetcher_0__i_snitch_icache_l0/i_clk_inv/U1_30/ZN (INV_X1)
+   0.00002    1.78193 ^ icache/gen_prefetcher_0__i_snitch_icache_l0/gen_array_1__gen_latch_i_clk_gate/U2/A2 (AND2_X1)
+   0.00000    1.78193   clock reconvergence pessimism
+   0.00000    1.78193   clock gating setup time
+              1.78193   data required time
+---------------------------------------------------------------
+              1.78193   data required time
+             -1.68305   data arrival time
+---------------------------------------------------------------
+              0.09889   slack (MET)
+
+
+Startpoint: icache/gen_prefetcher_3__i_snitch_icache_l0/data_reg_1__97_
+            (positive level-sensitive latch clocked by clk_i')
+Endpoint: icache/gen_prefetcher_3__i_snitch_icache_l0/tag_reg_3__vld_
+          (rising edge-triggered flip-flop clocked by clk_i)
+Path Group: clk_i
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   1.50000    1.50000   clock clk_i' (rise edge)
+   0.00000    1.50000   clock source latency
+   0.00000    1.50000 v clk_i (in)
+   0.03178    1.53178 v clkbuf_regs_0_clk_i/Z (CLKBUF_X3)
+   0.06469    1.59646 v clkbuf_0_clk_i_regs/Z (CLKBUF_X3)
+   0.07464    1.67110 v clkbuf_2_0_0_clk_i_regs/Z (CLKBUF_X3)
+   0.05966    1.73077 v clkbuf_5_1__f_clk_i_regs/Z (CLKBUF_X3)
+   0.04329    1.77406 v clkbuf_leaf_252_clk_i_regs/Z (CLKBUF_X3)
+   0.01213    1.78619 ^ icache/gen_prefetcher_3__i_snitch_icache_l0/i_clk_inv/U1_6/ZN (INV_X1)
+   0.84472    2.63091 ^ icache/gen_prefetcher_3__i_snitch_icache_l0/gen_array_1__gen_latch_i_clk_gate/U2/ZN (AND2_X1)
+   0.25047    2.88138 ^ icache/gen_prefetcher_3__i_snitch_icache_l0/data_reg_1__97_/G (DLH_X1)
+   0.07611    2.95749 v icache/gen_prefetcher_3__i_snitch_icache_l0/data_reg_1__97_/Q (DLH_X1)
+   0.02004    2.97753 ^ icache/gen_prefetcher_3__i_snitch_icache_l0/U1009/ZN (NAND2_X1)
+   0.04139    3.01892 v icache/gen_prefetcher_3__i_snitch_icache_l0/U1010/ZN (NAND4_X1)
+   0.03599    3.05491 v icache/gen_prefetcher_3__i_snitch_icache_l0/U1016/ZN (AND2_X1)
+   0.04738    3.10229 v icache/gen_prefetcher_3__i_snitch_icache_l0/U1032/ZN (AND4_X1)
+   0.02760    3.12989 ^ icache/gen_prefetcher_3__i_snitch_icache_l0/U1235/ZN (NAND4_X1)
+   0.01715    3.14704 v icache/gen_prefetcher_3__i_snitch_icache_l0/U2518/ZN (NAND2_X1)
+   0.03243    3.17947 v icache/gen_prefetcher_3__i_snitch_icache_l0/U2519/ZN (AND2_X1)
+   0.07637    3.25584 v icache/gen_prefetcher_3__i_snitch_icache_l0/i_lzc_branch/U4/ZN (OR3_X4)
+   0.08028    3.33612 ^ icache/gen_prefetcher_3__i_snitch_icache_l0/i_lzc_branch/U14/Z (MUX2_X2)
+   0.01242    3.34854 v icache/gen_prefetcher_3__i_snitch_icache_l0/U762/ZN (INV_X2)
+   0.03004    3.37858 v icache/gen_prefetcher_3__i_snitch_icache_l0/U844/ZN (AND2_X2)
+   0.02602    3.40459 v icache/gen_prefetcher_3__i_snitch_icache_l0/U845/ZN (AND2_X4)
+   0.03013    3.43473 v icache/gen_prefetcher_3__i_snitch_icache_l0/rebuffer189/Z (BUF_X1)
+   0.05361    3.48834 ^ icache/gen_prefetcher_3__i_snitch_icache_l0/U1171/ZN (INV_X1)
+   0.02338    3.51172 v icache/gen_prefetcher_3__i_snitch_icache_l0/U1206/ZN (OAI22_X1)
+   0.05770    3.56941 v icache/gen_prefetcher_3__i_snitch_icache_l0/U1237/ZN (OR2_X1)
+   0.04888    3.61830 ^ icache/gen_prefetcher_3__i_snitch_icache_l0/U1238/ZN (OAI21_X4)
+   0.05143    3.66972 ^ icache/gen_prefetcher_3__i_snitch_icache_l0/max_cap33/Z (CLKBUF_X3)
+   0.05340    3.72312 ^ icache/gen_prefetcher_3__i_snitch_icache_l0/U1719/ZN (AND3_X1)
+   0.05851    3.78164 v icache/gen_prefetcher_3__i_snitch_icache_l0/U1720/ZN (NAND4_X2)
+   0.04607    3.82771 ^ icache/gen_prefetcher_3__i_snitch_icache_l0/U1721/ZN (INV_X2)
+   0.09165    3.91936 v icache/gen_prefetcher_3__i_snitch_icache_l0/U1776/S (FA_X1)
+   0.04050    3.95986 v icache/gen_prefetcher_3__i_snitch_icache_l0/U1724/ZN (XNOR2_X1)
+   0.03198    3.99184 ^ icache/gen_prefetcher_3__i_snitch_icache_l0/U1725/ZN (NOR2_X1)
+   0.01498    4.00682 v icache/gen_prefetcher_3__i_snitch_icache_l0/U1832/ZN (NAND2_X1)
+   0.02396    4.03078 ^ icache/gen_prefetcher_3__i_snitch_icache_l0/U2000/ZN (NOR2_X1)
+   0.02431    4.05509 v icache/gen_prefetcher_3__i_snitch_icache_l0/U2001/ZN (NAND2_X1)
+   0.02594    4.08103 ^ icache/gen_prefetcher_3__i_snitch_icache_l0/U2047/ZN (NOR2_X4)
+   0.01185    4.09288 v icache/gen_prefetcher_3__i_snitch_icache_l0/U2048/ZN (NAND2_X4)
+   0.02381    4.11669 v icache/gen_prefetcher_3__i_snitch_icache_l0/U2129/ZN (AND2_X4)
+   0.02615    4.14283 v icache/gen_prefetcher_3__i_snitch_icache_l0/U2291/ZN (AND4_X4)
+   0.02870    4.17153 v icache/gen_prefetcher_3__i_snitch_icache_l0/U92/ZN (AND2_X4)
+   0.02174    4.19327 ^ icache/gen_prefetcher_3__i_snitch_icache_l0/U91/ZN (NAND2_X4)
+   0.02741    4.22068 v icache/gen_prefetcher_3__i_snitch_icache_l0/U267/ZN (OAI21_X4)
+   0.03551    4.25619 v icache/gen_prefetcher_3__i_snitch_icache_l0/U2299/ZN (AND2_X4)
+   0.03737    4.29357 v icache/gen_prefetcher_3__i_snitch_icache_l0/U74/ZN (AND3_X4)
+   0.03027    4.32384 v clone239/Z (BUF_X16)
+   0.05465    4.37849 ^ icache/gen_prefetcher_3__i_snitch_icache_l0/U2303/ZN (AOI211_X2)
+   0.00003    4.37852 ^ icache/gen_prefetcher_3__i_snitch_icache_l0/tag_reg_3__vld_/D (DFFR_X1)
+              4.37852   data arrival time
+
+   3.00000    3.00000   clock clk_i (rise edge)
+   0.00000    3.00000   clock source latency
+   0.00000    3.00000 ^ clk_i (in)
+   0.03089    3.03089 ^ clkbuf_regs_0_clk_i/Z (CLKBUF_X3)
+   0.06134    3.09223 ^ clkbuf_0_clk_i_regs/Z (CLKBUF_X3)
+   0.07006    3.16228 ^ clkbuf_2_0_0_clk_i_regs/Z (CLKBUF_X3)
+   0.05704    3.21932 ^ clkbuf_5_1__f_clk_i_regs/Z (CLKBUF_X3)
+   0.04134    3.26066 ^ clkbuf_leaf_254_clk_i_regs/Z (CLKBUF_X3)
+   0.00029    3.26094 ^ icache/gen_prefetcher_3__i_snitch_icache_l0/tag_reg_3__vld_/CK (DFFR_X1)
+   0.00000    3.26094   clock reconvergence pessimism
+  -0.03744    3.22350   library setup time
+              3.22350   data required time
+---------------------------------------------------------------
+              3.22350   data required time
+             -4.37852   data arrival time
+---------------------------------------------------------------
+             -1.15502   slack (VIOLATED)
+
+
+Startpoint: icache/gen_prefetcher_0__i_snitch_icache_l0/data_reg_2__107_
+            (positive level-sensitive latch clocked by clk_i')
+Endpoint: inst_data_o_0__11_ (output port clocked by paired_virtual)
+Path Group: paired_virtual
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   1.50000    1.50000   clock clk_i' (rise edge)
+   0.00000    1.50000   clock source latency
+   0.00000    1.50000 v clk_i (in)
+   0.03178    1.53178 v clkbuf_regs_0_clk_i/Z (CLKBUF_X3)
+   0.06469    1.59646 v clkbuf_0_clk_i_regs/Z (CLKBUF_X3)
+   0.07425    1.67071 v clkbuf_2_3_0_clk_i_regs/Z (CLKBUF_X3)
+   0.05674    1.72746 v clkbuf_5_30__f_clk_i_regs/Z (CLKBUF_X3)
+   0.04260    1.77006 v clkbuf_leaf_90_clk_i_regs/Z (CLKBUF_X3)
+   0.01223    1.78229 ^ icache/gen_prefetcher_0__i_snitch_icache_l0/i_clk_inv/U1_28/ZN (INV_X1)
+   0.77695    2.55924 ^ icache/gen_prefetcher_0__i_snitch_icache_l0/gen_array_2__gen_latch_i_clk_gate/U2/ZN (AND2_X1)
+   0.33915    2.89839 ^ icache/gen_prefetcher_0__i_snitch_icache_l0/data_reg_2__107_/G (DLH_X1)
+   0.07496    2.97336 v icache/gen_prefetcher_0__i_snitch_icache_l0/data_reg_2__107_/Q (DLH_X1)
+   0.01860    2.99196 ^ icache/gen_prefetcher_0__i_snitch_icache_l0/U1319/ZN (NAND2_X1)
+   0.03983    3.03179 v icache/gen_prefetcher_0__i_snitch_icache_l0/U1321/ZN (NAND4_X1)
+   0.02035    3.05214 ^ icache/gen_prefetcher_0__i_snitch_icache_l0/U2495/ZN (NAND2_X1)
+   0.01324    3.06538 v icache/gen_prefetcher_0__i_snitch_icache_l0/U2496/ZN (NAND2_X1)
+   0.16738    3.23276 v icache/gen_prefetcher_0__i_snitch_icache_l0/U98/ZN (OR4_X1)
+   0.00182    3.23459 v inst_data_o_0__11_ (out)
+              3.23459   data arrival time
+
+   3.00000    3.00000   clock paired_virtual (rise edge)
+   0.00000    3.00000   clock network delay (ideal)
+   0.00000    3.00000   clock reconvergence pessimism
+  -0.60000    2.40000   output external delay
+              2.40000   data required time
+---------------------------------------------------------------
+              2.40000   data required time
+             -3.23459   data arrival time
+---------------------------------------------------------------
+             -0.83459   slack (VIOLATED)
+
+

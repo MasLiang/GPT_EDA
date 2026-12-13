@@ -1,0 +1,15 @@
+round	alias	design	callback	two_pin_relaxed	mean_relaxed_weight	multi_pin_relaxed	gradient_refresh_count	late	safe	pool	global_skips	tested	local_skips	applied	direct_up	direct_down
+12	T05	GCD	1	0		0	0	0	1	17	0	0	0	0	0	0
+12	T05	GCD	2	0		0	0	1	1	25	0	2	0	2	0	0
+12	T06	PicoRV32	1	0		0	0	0	1	1398	0	69	0	69	0	0
+12	T06	PicoRV32	2	0		0	0	1	1	1391	0	63	0	63	19	0
+12	T10	AES	1	0		0	0	0	1	1074	0	0	0	0	0	0
+12	T10	AES	2	0		0	0	1	1	1070	0	88	0	88	0	0
+12	T12	MemPool	1	2091	0.7623506378766156	0	0	0	0	2396	2396	0	0	0	0	0
+12	T12	MemPool	2	2049	0.729053313831136	0	0	1	0	2378	2378	0	0	0	0	0
+12	V05	bp_fe	1	2609	0.9913780805787654	0	0	0	0	2788	2788	0	0	0	0	0
+12	V05	bp_fe	2	7356	0.9810319739151677	0	0	1	0	2888	2888	0	0	0	0	0
+12	V06	dynamic_node	1	276	0.9427350993115956	0	0	0	0	1427	1427	0	0	0	0	0
+12	V06	dynamic_node	2	357	0.9389807205042016	0	0	1	0	1382	1382	0	0	0	0	0
+12	V07	TPU	1	0		0	0	0	1	3204	0	0	0	0	0	0
+12	V07	TPU	2	0		0	0	1	1	3170	0	114	0	114	0	0

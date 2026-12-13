@@ -1,0 +1,107 @@
+{
+  "orfs": "d0e5b3c13e4bb9bdbd33493d5e87656dcae66384",
+  "libraries": {
+    "NangateOpenCellLibrary_typical.lib": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+    "fakeram45_64x64.lib": "8d1b523a1deb90f7790aac4aae3b62a75bd0f3f2fcb3a1ef1fcf70830f76a4a2",
+    "fakeram45_512x64.lib": "52bec9c35e3ed922459e336aa0e3f9a9e90c1caff6a6d9fff1743902e00e5dce",
+    "fakeram45_64x7.lib": "ba1159fae40f3a57bc261eca0225c2a0453edf911e8a66a427c395dffe84dfe7",
+    "fakeram45_64x96.lib": "86fa0230648545219a13bf78e1d9a03892d21f953d63e1702df5beb35417456e"
+  },
+  "cases": {
+    "T05": {
+      "name": "GCD",
+      "split": "train",
+      "env": {
+        "EXPECTED_TOP": "gcd",
+        "CTS_BUF": "CLKBUF_X3",
+        "DRT_CAP": "64"
+      },
+      "libraries": [
+        "NangateOpenCellLibrary_typical.lib"
+      ],
+      "input_sha256": "596c31e1e8cdf4e7cbd29746b6aa747c7d86aca8db27f38fce893fe6f43cdfc4"
+    },
+    "T06": {
+      "name": "PicoRV32",
+      "split": "train",
+      "env": {
+        "EXPECTED_TOP": "picorv32",
+        "CTS_BUF": "CLKBUF_X3",
+        "DRT_CAP": "64"
+      },
+      "libraries": [
+        "NangateOpenCellLibrary_typical.lib"
+      ],
+      "input_sha256": "aaf1d468620aaa3282302d133ec1e0b8b5c5c95d3dee7d77ddfb8415bef3adf1"
+    },
+    "T10": {
+      "name": "AES",
+      "split": "train",
+      "env": {
+        "EXPECTED_TOP": "aes_cipher_top",
+        "CTS_BUF": "CLKBUF_X3",
+        "DRT_CAP": "64"
+      },
+      "libraries": [
+        "NangateOpenCellLibrary_typical.lib"
+      ],
+      "input_sha256": "484fe401979e154815aa925978baa2216f100c3327dc54c9c2cc1e4aece1ba0f"
+    },
+    "T12": {
+      "name": "MemPool",
+      "split": "train",
+      "env": {
+        "EXPECTED_TOP": "mempool_icache",
+        "CTS_BUF": "CLKBUF_X3",
+        "DRT_CAP": "64"
+      },
+      "libraries": [
+        "NangateOpenCellLibrary_typical.lib",
+        "fakeram45_64x64.lib"
+      ],
+      "input_sha256": "89a524fb733edbed14ff80be4f5fb3187f033bf420694552860253874cec7525"
+    },
+    "V05": {
+      "name": "bp_fe",
+      "split": "validation",
+      "env": {
+        "EXPECTED_TOP": "bp_fe_top",
+        "CTS_BUF": "CLKBUF_X3",
+        "DRT_CAP": "64"
+      },
+      "libraries": [
+        "NangateOpenCellLibrary_typical.lib",
+        "fakeram45_512x64.lib",
+        "fakeram45_64x7.lib",
+        "fakeram45_64x96.lib"
+      ],
+      "input_sha256": "811d5daf30ff00e0ec7d28c771b25cff9b428d96085ed72e7d9a65bf12c9c282"
+    },
+    "V06": {
+      "name": "dynamic_node",
+      "split": "validation",
+      "env": {
+        "EXPECTED_TOP": "dynamic_node_top_wrap",
+        "CTS_BUF": "CLKBUF_X3",
+        "DRT_CAP": "64"
+      },
+      "libraries": [
+        "NangateOpenCellLibrary_typical.lib"
+      ],
+      "input_sha256": "5d7f4de45945df7e67b29bc3a2c205227c78f2062b73f6d4738fa6be25d3c414"
+    },
+    "V07": {
+      "name": "TPU",
+      "split": "validation",
+      "env": {
+        "EXPECTED_TOP": "tpu",
+        "CTS_BUF": "CLKBUF_X3",
+        "DRT_CAP": "64"
+      },
+      "libraries": [
+        "NangateOpenCellLibrary_typical.lib"
+      ],
+      "input_sha256": "c6780872a7ec6b15c2f6c0288a116f2c2f34da23a6ba87acbf347caa8d57e794"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+Startpoint: ld (input port clocked by vclk_clk)
+Endpoint: _35219_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock vclk_clk (rise edge)
+   0.21000    0.21000   clock network delay (ideal)
+   0.16400    0.37400 ^ input external delay
+   0.00000    0.37400 ^ ld (in)
+   0.03196    0.40596 ^ _35219_/D (DFF_X1)
+              0.40596   data arrival time
+
+   0.00000    0.00000   clock clk (rise edge)
+   0.00000    0.00000   clock source latency
+   0.00000    0.00000 ^ clk (in)
+   0.06451    0.06451 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.05111    0.11562 ^ clkbuf_2_2_0_clk/Z (CLKBUF_X3)
+   0.09448    0.21010 ^ clkbuf_3_4__f_clk/Z (CLKBUF_X3)
+   0.05699    0.26709 ^ clkbuf_leaf_40_clk/Z (CLKBUF_X3)
+   0.00021    0.26730 ^ _35219_/CK (DFF_X1)
+   0.00000    0.26730   clock reconvergence pessimism
+   0.01898    0.28628   library hold time
+              0.28628   data required time
+---------------------------------------------------------------
+              0.28628   data required time
+             -0.40596   data arrival time
+---------------------------------------------------------------
+              0.11968   slack (MET)
+
+
+Startpoint: _35422_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: text_out[74] (output port clocked by vclk_clk)
+Path Group: vclk_clk
+Path Type: min
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock clk (rise edge)
+   0.00000    0.00000   clock source latency
+   0.00000    0.00000 ^ clk (in)
+   0.06451    0.06451 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04810    0.11262 ^ clkbuf_2_0_0_clk/Z (CLKBUF_X3)
+   0.05652    0.16914 ^ clkbuf_3_0__f_clk/Z (CLKBUF_X3)
+   0.04192    0.21106 ^ clkbuf_leaf_102_clk/Z (CLKBUF_X3)
+   0.00029    0.21134 ^ _35422_/CK (DFF_X1)
+   0.08292    0.29427 v _35422_/Q (DFF_X1)
+   0.00008    0.29434 v text_out[74] (out)
+              0.29434   data arrival time
+
+   0.00000    0.00000   clock vclk_clk (rise edge)
+   0.21000    0.21000   clock network delay (ideal)
+   0.00000    0.21000   clock reconvergence pessimism
+  -0.16400    0.04600   output external delay
+              0.04600   data required time
+---------------------------------------------------------------
+              0.04600   data required time
+             -0.29434   data arrival time
+---------------------------------------------------------------
+              0.24834   slack (MET)
+
+
