@@ -1,0 +1,112 @@
+{
+  "source_commit": "8149ccb78b05e29d5abb9f0e1badc386e7d1d45a",
+  "openroad_commit": "f131605002c80444f79b18e95e0c7cb657ec024d",
+  "rebuilt_binary_sha256": {
+    "Config3": "20836cde5b3730a4017c59ed4238ec55446006c09b4251c240437160a7157ed7",
+    "R12": "60d3c05e7285eee2fb698131bb3c476abeb5fcbaf06d5023530dfc10e96cc752"
+  },
+  "build": "Bazel 9.2.0 release CLI, local pinned source mirror and dependency cache",
+  "seed": 1,
+  "cpu_ids": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "exclusive_project_lock": true,
+  "threads_per_run": 8,
+  "started": "2026-12-14T11:25:53+08:00",
+  "completed": "2026-12-14T12:02:50+08:00",
+  "replay_wall_s": 2214.5401928559877,
+  "model_calls": 0,
+  "blind_runs": 0,
+  "comparison_sha256": "eb2d5a49b9ce347fc90e206da5c9461065d5cc6000451343aba6363b541bfc4a",
+  "cases": {
+    "T05": "GCD",
+    "T06": "PicoRV32",
+    "T10": "AES",
+    "T12": "MemPool",
+    "V05": "bp_fe",
+    "V06": "dynamic_node",
+    "V07": "TPU"
+  },
+  "run_count": 14,
+  "matched_hashes": {
+    "gp": 14,
+    "dp": 14,
+    "post_drt": 14
+  },
+  "matched_checks": {
+    "gp": 14,
+    "dp": 14,
+    "input": 14,
+    "coverage": 14,
+    "setup_path": 14,
+    "hold_path": 14,
+    "after_cts": 14,
+    "after_hold": 14,
+    "postroute_observations": 14,
+    "gp_observations": 14
+  },
+  "non_time_metrics_exact_runs": 8,
+  "non_time_metrics_within_1e_7_runs": 14,
+  "only_non_time_mismatch": "Config3.net_buffer_area_um2",
+  "max_abs_area_delta_um2": 1.3642420526593924e-12,
+  "dbu_per_um": 2000,
+  "guards": {
+    "T05": "PASS",
+    "T06": "PASS",
+    "T10": "PASS",
+    "T12": "PASS",
+    "V05": "PASS",
+    "V06": "PASS",
+    "V07": "PASS"
+  },
+  "grades_equal_archive": true,
+  "validation": {
+    "Config3": {
+      "rank": [
+        0,
+        -3.635834843,
+        -1.554321038,
+        -0.494816593,
+        -3.635834843,
+        -1.554321038
+      ],
+      "worst_wns_cycles": {
+        "setup": -3.635834843073048,
+        "hold": 0.0
+      },
+      "mean_scaled_tns": {
+        "setup": -0.9896331860268268,
+        "hold": 0.0
+      }
+    },
+    "R12": {
+      "rank": [
+        0,
+        -3.611377315,
+        -1.544584296,
+        -0.495204985,
+        -3.611377315,
+        -1.544584296
+      ],
+      "worst_wns_cycles": {
+        "setup": -3.61137731516341,
+        "hold": 0.0
+      },
+      "mean_scaled_tns": {
+        "setup": -0.9904099707887059,
+        "hold": 0.0
+      }
+    }
+  },
+  "decision": "NOT_PROMOTED",
+  "issues": [
+    "validation.regressed.mean_scaled_tns.setup"
+  ]
+}

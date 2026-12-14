@@ -9,6 +9,19 @@
 | [flow](flow/README.md) | 七题输入、两组执行流程、原评分规则、正式日志和[结果分析](flow/results/ANALYSIS.md) |
 | [eda](eda/README.md) | [最终补丁](eda/r12.patch)、四个改动后的源文件、固定版本的双构建脚本 |
 
+## 七题复测结果
+
+2026 年 12 月 14 日，从 GitHub 下载 [8149ccb](https://github.com/MasLiang/GPT_EDA/tree/8149ccb78b05e29d5abb9f0e1badc386e7d1d45a) 并重新编译两个版本，在同一台机器上独占八个 P 核，完成 7 题 × 2 组共 14 次后端运行。**全局布局、详细布局和详布终态的 42 对数据库哈希全部相同**。两组的 setup/hold WNS 和 TNS、过孔、线长与各自归档的差值均为零，全部连通且终态零 DRC。
+
+| 全流程合计 | 原归档 | 重编译复测 | 变化 |
+| --- | ---: | ---: | ---: |
+| Config 3 | 1,119.75 s | 1,114.98 s | −0.43% |
+| R12 | 1,079.96 s | 1,088.30 s | +0.77% |
+
+除耗时外，六份 Config 3 回执的净缓冲面积有浮点末位差异，按整数面积复核一致。逐题检查和验证面板分数均复现，最终裁决仍为 **NOT_PROMOTED**。
+
+[最终复现报告](flow/results/reproduction/README.md) · [逐题对照表](flow/results/reproduction/recheck.tsv) · [核验记录](flow/results/reproduction/verification.json)
+
 ## 下载与复现
 
 | 目的 | 操作 | 需要什么 |
@@ -61,7 +74,7 @@ python3 flow/replay.py --fetch-only
 python3 flow/replay.py --case T05 --out runs/gcd
 ~~~
 
-程序依次运行 Config 3 和 R12。仅全局布局切换可执行文件，两组从详细布局到后布线时序分析都使用原版 OpenROAD。两组均显示 `changed metrics []` 和 `changed ODB hashes []` 时，说明非耗时指标以及 GP、DPL 文件哈希与归档一致。单题只报告配对结果，不给出整组晋级裁决。
+程序依次运行 Config 3 和 R12。仅全局布局切换可执行文件，两组从详细布局到后布线时序分析都使用原版 OpenROAD。两组均显示 `changed metrics []` 和 `changed ODB hashes []` 时，说明非耗时指标的绝对差均不超过 10⁻⁷，且 GP、DPL 文件哈希与归档一致。单题只报告配对结果，不给出整组晋级裁决。
 
 | GCD 核对项 | Config 3 | R12 |
 | --- | ---: | ---: |
@@ -78,7 +91,7 @@ python3 flow/replay.py --all --out runs/panel
 python3 flow/report.py --run runs/panel
 ~~~
 
-第一条命令执行 4 道训练题和 3 道开发验证题，每题两组，共 14 次完整后端运行。结束时自动汇总。第二条命令可随时重读该次结果，不会重复布线。两个辅助时序参照沿用[归档指标](flow/results/controls.json)。
+第一条命令执行 4 道训练题和 3 道开发验证题，每题两组，共 14 次完整后端运行。结束时自动汇总。第二条命令可随时重读该次结果，不会重复布线。两个辅助时序参照沿用[归档指标](flow/results/controls.json)。完成后可按[核对方法](flow/results/reproduction/README.md#如何核对)检查三个阶段的全部 42 份数据库。
 
 | 生成文件 | 内容 |
 | --- | --- |
