@@ -1,4 +1,25 @@
-# GPT_EDA · OpenROAD 全局布局与后布线时序
+# GPT_EDA · 独立布局器与 OpenROAD 后布线时序
+
+仓库发布两项可以分别复现的工作。两项均可在本地运行，无需调用模型。
+
+| 研究问题 | 复现入口 | 主要结果 |
+| --- | --- | --- |
+| LLM 从布局骨架出发，能否开发出可复用的标准单元布局器？ | [独立 Placer v3 · 下载与复现](standalone_placer/README.md) | 六个新家族上，两轨均 6/6 合法。对同预算自研基线，60 秒和 15 秒轨的 HPWL 逐题等权降低 16.37% 和 21.89% |
+| 修改 OpenROAD 全局布局后，布线后的时序如何变化？ | [R12 · 七题复测结果](#七题复测结果) · [下载与复现](#下载与复现) | 7/7 通过逐题检查，开发验证面板未晋级 |
+
+### 只下载独立 Placer
+
+~~~bash
+git clone --depth 1 --filter=blob:none --sparse https://github.com/MasLiang/GPT_EDA.git
+cd GPT_EDA
+git sparse-checkout set standalone_placer
+cd standalone_placer
+python3 flow/report.py
+~~~
+
+这一步用 Python 标准库复算六题配对结果。[独立目录](standalone_placer/README.md)还提供从最终坐标核验 30 份布局和从源码重跑双轨的方法。[结果分析](standalone_placer/results/ANALYSIS.md)将同预算比较与 OpenROAD 的 60 秒主参考、600 秒辅助参考分开报告。下文仅涉及 OpenROAD 时序实验。
+
+## OpenROAD 全局布局与后布线时序
 
 这里发布可观测时序阶段选定的 **R12**。模型修改 OpenROAD 的 C++ 布局算法，最终由编译后的求解器直接处理设计。复现时无需调用模型或提供 API 密钥。
 

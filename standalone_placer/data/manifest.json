@@ -1,0 +1,171 @@
+{
+  "cpu_ids": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "seed": 1,
+  "tracks": {
+    "quality60": {
+      "revision": "870df6de372ab1aa6df3005a93a80366113fe80c",
+      "wall": 60,
+      "solver": "quality60"
+    },
+    "fast15": {
+      "revision": "ca12d1f05a37504b66f961295eb352a3570e5fc2",
+      "wall": 15,
+      "solver": "fast15"
+    },
+    "base60": {
+      "revision": "47ce19e30094c7d8be57ddb978e6aa115b611079",
+      "wall": 60,
+      "solver": "baseline"
+    },
+    "base15": {
+      "revision": "47ce19e30094c7d8be57ddb978e6aa115b611079",
+      "wall": 15,
+      "solver": "baseline"
+    }
+  },
+  "solvers": {
+    "quality60": {
+      "revision": "870df6de372ab1aa6df3005a93a80366113fe80c",
+      "sources": {
+        "placement.cpp": "48171dd3da091f5b68d712d85a7438ebefb0fa4d29d531f577009b1b69e0fb79",
+        "solver.py": "c7c5e0fb823c7fea47db63fd9e1b824491a44c45c2f556fd0f12887c9be81aec"
+      },
+      "original_binary_sha256": "516af6ab410dba15dd04686411ff2027b699cd598d1bc24f1eafb1b5996894cf"
+    },
+    "fast15": {
+      "revision": "ca12d1f05a37504b66f961295eb352a3570e5fc2",
+      "sources": {
+        "placement.cpp": "7c1104a73246cc96363af44a1b7518a972d56948cd4b064bf11dbf0bcba69f3f",
+        "solver.py": "c7c5e0fb823c7fea47db63fd9e1b824491a44c45c2f556fd0f12887c9be81aec"
+      },
+      "original_binary_sha256": "533923fc530f4e4c9832d5cbf3857b5ce35f3130f9610b563152401010bfedd4"
+    },
+    "baseline": {
+      "revision": "47ce19e30094c7d8be57ddb978e6aa115b611079",
+      "sources": {
+        "placement.cpp": "7a840331a3bace7d2d60a74cf6ae5fea319c9e833e11231d257102e1417f7e10",
+        "solver.py": "50346898d1aca97cd31393dc4fe41fd1f443234f5b5b4c3d7431905db0b5600d"
+      },
+      "original_binary_sha256": "89415af874f285110874b2d8806b2f17da3cf6b81b7375825042dfb974cf77e4"
+    }
+  },
+  "cases": {
+    "chi_async_bridge": {
+      "movable": 197120,
+      "fixed_macros": 0,
+      "platform": "asap7",
+      "input_sha256": "dc912c20590b9b1eb75f65bbf2a5a086d4f0a67259b3395daa53e658ab598fef",
+      "source_sha256": "0d591bfcd0037c6e57a0938c5036f6d2b6e92dff2f061414782e7ed81927813f",
+      "upstream": "https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts/tree/d0e5b3c13e4bb9bdbd33493d5e87656dcae66384/flow/designs/src/chi_async_bridge",
+      "reference60": {
+        "status": "TIMEOUT",
+        "wall_seconds": 60.02833683975041
+      },
+      "reference600": {
+        "status": "PASS",
+        "wall_seconds": 86.04289482999593,
+        "hpwl_um": 846471.9655
+      },
+      "identity_sha256": "7966b0494e0ce36b4a6bca1e9010ce24d0a2ecc8c15f54c0c6c5840962c76e03",
+      "placements_sha256": "1b7831fa8e6b58807a3f0d2dfac2cadcac4e3dcfbdf96ea324a7d175ce591b51"
+    },
+    "keccak": {
+      "movable": 30278,
+      "fixed_macros": 0,
+      "platform": "nangate45",
+      "input_sha256": "ae9bf20778e8abbe0655cb3a9ffba54d8091036bbd835281841fe64d41dac05c",
+      "source_sha256": "f376d43036cdeb1c2fb1ce81e91f9cb366cb9744bae3362c924e6e53bf23aaa4",
+      "upstream": "https://github.com/freecores/sha3/tree/c25a5befc75e8f8392fdbff040165428b2f54bfd",
+      "reference60": {
+        "status": "PASS",
+        "wall_seconds": 9.749859599862248,
+        "hpwl_um": 1004549.9175
+      },
+      "reference600": null,
+      "identity_sha256": "1a34b42f9798cdb914d5f3a773a2e1dd1e4c479882ea020faeffdbda139fcac9",
+      "placements_sha256": "70e6308d03cd937fbfdbab4477426c37b66483fb0695b839022634426ff34c48"
+    },
+    "modexp": {
+      "movable": 257965,
+      "fixed_macros": 0,
+      "platform": "nangate45",
+      "input_sha256": "1bc9ad9387eef5cd93b5025486513e67667c59481321106b3bf1dc3966720293",
+      "source_sha256": "857befaca9595d91b948cea8107d07b8eba8ff35e5c2baf16c10e8920f026199",
+      "upstream": "https://github.com/secworks/modexp/tree/7a3211e0008c7b77c295640079bf014bc57ac6d6",
+      "reference60": {
+        "status": "TIMEOUT",
+        "wall_seconds": 60.041500515304506
+      },
+      "reference600": {
+        "status": "PASS",
+        "wall_seconds": 189.38239175407216,
+        "hpwl_um": 6417369.315
+      },
+      "identity_sha256": "5ca18b3ff76b43977c2a973be3343bf82aff28fec9d5634795103e73ab4a94d4",
+      "placements_sha256": "9f09d8548819a8a4edbe106118062f599b67733b63b9727cdc2b71e62e590139"
+    },
+    "or1200": {
+      "movable": 564237,
+      "fixed_macros": 0,
+      "platform": "nangate45",
+      "input_sha256": "960ede272e8004e80e77c0128a47a1d80a17daebf0b64dcbe12e16fbf2f8e104",
+      "source_sha256": "fb156532a7b098e5c18f5a744c63198cb056d72d184b2d84c1e0a924c6f7ec9e",
+      "upstream": "https://github.com/openrisc/or1200/tree/83ac6b42d73f00daa88a996a1f6738d5a639a105",
+      "reference60": {
+        "status": "TIMEOUT",
+        "wall_seconds": 60.116128326859325
+      },
+      "reference600": {
+        "status": "PASS",
+        "wall_seconds": 455.4499996849336,
+        "hpwl_um": 31509811.6725
+      },
+      "identity_sha256": "4fd489c989363a28057605adc9f4beecb85c3465e647efd328dcf36554cbbfd8",
+      "placements_sha256": "5f9070815a612466400f57d3c3fbca0ffe33655e1dd6dd1c79e997f5f00cb34e"
+    },
+    "vga_lcd": {
+      "movable": 59280,
+      "fixed_macros": 0,
+      "platform": "nangate45",
+      "input_sha256": "def58e33c6742ba1c6d17d367921ff6306cdee126f25e192d327efc036bfd1d8",
+      "source_sha256": "15962e5f7bbbeb494891c93bf9d02c7e39d8598e90fd9f473353bf1cfdc73769",
+      "upstream": "https://github.com/freecores/vga_lcd/tree/6baa0f08e50457dc528ec877420e97e3eea68233",
+      "reference60": {
+        "status": "PASS",
+        "wall_seconds": 23.95142395608127,
+        "hpwl_um": 1229284.4775
+      },
+      "reference600": null,
+      "identity_sha256": "6f7ffafa7156fb9dc20049458445fbe245902636ff691532765547e5212cc857",
+      "placements_sha256": "aa1675e5044bae0e397df99c4c3418fdd9a6f637e982d8ef0cbab32dcd25e892"
+    },
+    "nvdla": {
+      "movable": 152636,
+      "fixed_macros": 128,
+      "platform": "nangate45",
+      "input_sha256": "28a20086795c06c2f6f2d99a2808f6bf5252abd181d4870be63892f11407887b",
+      "source_sha256": "19e511be7a7c8de92ecd2a365f6948f37440739ad78a94ebd5b007537abb6aa9",
+      "upstream": "https://github.com/TILOS-AI-Institute/MacroPlacement/tree/20eddb6b35232e86e6008b9deec8da77633a2f07/Flows/NanGate45/nvdla",
+      "reference60": {
+        "status": "TIMEOUT",
+        "wall_seconds": 60.050462692976
+      },
+      "reference600": {
+        "status": "PASS",
+        "wall_seconds": 183.14932276122272,
+        "hpwl_um": 7258013.1025
+      },
+      "identity_sha256": "936808a1ef1f9da1e23bfddb1501c7b15dd3e0afc7dcd6616be53579f77c6cde",
+      "placements_sha256": "d747d490edaa76a6f66d5bca657038a82476c1e05364a344ee17d1c2b2aa97cd"
+    }
+  }
+}
